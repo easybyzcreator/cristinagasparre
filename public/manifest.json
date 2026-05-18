@@ -1,0 +1,20 @@
+{
+  "name": "CRIS GASPARRE",
+  "short_name": "CRIS GASPARRE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#865d39",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/Cpb8V9hN/patitour-2026-04-28-T134359-478.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/Cpb8V9hN/patitour-2026-04-28-T134359-478.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
